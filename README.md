@@ -22,3 +22,9 @@ Keep the side vents clear and verify airflow with the cage installed in the nose
 The cage follows the supplied nose profile. TBS describes the stock cage as friction-mounted. A rear stop that bears on a solid battery-tray rib is needed to positively resist rearward motion on a nose landing. Its dimensions depend on the installed gap and rib position. This revision has no fitted rear stop and has not been impact-tested.
 
 [DJI mounting drawings and cooling instructions](https://dl.djicdn.com/downloads/DJI_O4_Air_Unit_Series/UM/DJI_O4_Air_Unit_Series_User_Manual_v1.0_en.pdf) · [TBS Chupito manual](https://www.team-blacksheep.com/media/files/tbs-chupito-manual.pdf)
+
+## Separate camera-pod retention clip
+
+Print [TBS_Chupito_Camera_Pod_Clip.stl](TBS_Chupito_Camera_Pod_Clip.stl) as a third, separate piece. It is the supplied 13.0 × 8.9 × 11.0 mm STL from the [Thingiverse camera-pod clip project](https://www.thingiverse.com/thing:7150564/files). The clip is intended to help keep the cage from sliding back into the fuselage.
+
+With the cage seated, dry-fit the clip against the cage and battery tray. Check that the clip bears on a solid part of the tray, takes up rearward play, and leaves the wiring free. Fit in the airframe and impact performance still need physical verification.
